@@ -7,7 +7,6 @@
   var DEST = {
     chatbot: "https://axiom.org/chatbot",
     regdemo: "https://axiom.org/reg-demo",
-    builder: "https://axiom.org/builder",
     workflow: "https://axiom.org/workflow",
     snap: "https://axiom.org/snap",
     microsim: "https://axiom.org/microsim",
@@ -60,9 +59,6 @@
   // attributes; `audience` maps to AUDIENCES; `featured` marks the hero tile.
   var DEMOS = [
     // — Builders —
-    { id: "builder", kicker: "Form Builder", title: "Build a form",
-      desc: "Partner intake forms powered by Axiom inputs, outputs, and explanations.",
-      mode: "App", geo: "—", badge: "compose", audience: "builders" },
     { id: "architecture", kicker: "Architecture", title: "Understand the stack",
       desc: "The concept registry, adapters, and engines behind every encoding.",
       mode: "Map", geo: "—", badge: "ecosystem", audience: "builders" },
@@ -78,8 +74,8 @@
       desc: "Colorado SNAP processing rules (10 CCR 2506-1) mapped to RuleSpec.",
       mode: "App", geo: "US·CO", badge: "caseworker", audience: "gov" },
     { id: "snap", kicker: "Benefits cliff explorer", title: "Explore benefits cliffs",
-      desc: "Reform Colorado SNAP parameters and watch cliffs and marginal rates shift live.",
-      mode: "App", geo: "US·CO", badge: "validated · 0×", audience: "gov" },
+      desc: "Reform New York SNAP parameters and watch cliffs and marginal rates shift live.",
+      mode: "App", geo: "US·NY", badge: "validated · 0×", audience: "gov" },
     { id: "microsim", kicker: "Microsim", title: "Simulate household impacts",
       desc: "Federal and state reforms against the Enhanced CPS — population impacts.",
       mode: "Population", geo: "US", badge: "validated · 0×", audience: "gov" }
@@ -106,7 +102,6 @@
     workflow: "posters/workflow.png",
     guidance: "posters/guidance.png",
     chatbot: "posters/chatbot.png",
-    builder: "posters/builder.png",
     snap: "posters/snap.png",
     microsim: "posters/microsim.png"
   };
@@ -114,7 +109,7 @@
   // "live" keeps the scaled live iframe in each card. Anything else gets a
   // poster, and the live demo loads only when the visitor opens the card.
   // Phones and tablets (no hover, coarse pointer) keep offscreen frames alive
-  // as the visitor scrolls, so six live demos pile up in one tab there.
+  // as the visitor scrolls, so five live demos pile up in one tab there.
   function previewMode(env) {
     return env.hover && env.finePointer && !env.reducedMotion ? "live" : "poster";
   }

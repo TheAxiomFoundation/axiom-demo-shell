@@ -8,13 +8,13 @@ const { chromium, devices } = require("playwright");
 const { loadProto, serve } = require("./helpers.cjs");
 
 const PROTO = loadProto();
-const GALLERY_IDS = ["workflow", "guidance", "chatbot", "builder", "snap", "microsim"];
+const GALLERY_IDS = ["workflow", "guidance", "chatbot", "snap", "microsim"];
 
 let browser, srv;
 test.before(async () => { browser = await chromium.launch(); srv = await serve(); });
 test.after(async () => { await browser.close(); srv.server.close(); });
 
-async function open(contextOptions) {
+async function open(contextOptions, query = "") {
   const context = await browser.newContext(contextOptions);
   const demoLoads = [];
   await context.route(/^https:\/\/(axiom\.org|app\.axiom-foundation\.org)\//, (route) => {
@@ -24,7 +24,7 @@ async function open(contextOptions) {
   // Third-party analytics and fonts are irrelevant here; keep the run offline.
   await context.route(/googletagmanager|posthog|fonts\.(googleapis|gstatic)/, (r) => r.abort());
   const page = await context.newPage();
-  await page.goto(srv.base + "index.html", { waitUntil: "load" });
+  await page.goto(srv.base + "index.html" + query, { waitUntil: "load" });
   return { context, page, demoLoads };
 }
 
@@ -66,6 +66,14 @@ test("desktop: every card keeps its live preview", async () => {
     await page.locator('.tile[data-demo="snap"]').click();
     await page.locator("#mnext").click();
     assert.equal(await iframesIn(page, "#mview"), 2);
+  } finally { await context.close(); }
+});
+
+test("an old link to a demo that left the gallery opens the plain gallery", async () => {
+  const { context, page } = await open({ viewport: { width: 1440, height: 900 } }, "?d=builder");
+  try {
+    assert.equal(await page.locator("#canvas .tile").count(), GALLERY_IDS.length);
+    assert.equal(await page.locator("#overlay.on").count(), 0);
   } finally { await context.close(); }
 });
 
