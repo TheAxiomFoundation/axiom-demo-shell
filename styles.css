@@ -346,10 +346,6 @@ h1 {
   color: var(--ink-soft);
 }
 
-.preview-builder iframe {
-  --preview-scale: 0.18;
-}
-
 .gcard-body {
   display: flex;
   flex-direction: column;

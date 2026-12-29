@@ -9,12 +9,11 @@ One surface: the gallery (`index.html`). The Journey page was removed in
 `cddc469`.
 
 The gallery shows every Axiom demo on one screen as a scaled live preview,
-grouped into four rows by use case (`USECASES` in `index.html`):
+grouped into three rows by use case (`USECASES` in `index.html`):
 
 - **Build government systems on the law** — Workflow checker, Guidance impact
 - **Ground AI models in citable law** — Chatbot
-- **Power products on rules you don't rebuild** — Form Builder
-- **Simulate policy on real rules** — Benefits cliff explorer (Colorado SNAP), Microsim
+- **Simulate policy on real rules** — Benefits cliff explorer (New York SNAP), Microsim
 
 Clicking a tile expands the demo into a large in-page pop-up with the live,
 fully interactive app (deep-linkable via `?d=<id>`, browser-back closes,
@@ -63,9 +62,8 @@ mirrors it. The old `*.vercel.app` URLs remain live and redirect to the
 | (shell)      | Demo gallery          | https://axiom.org/demos             |
 | chatbot      | Chatbot               | https://axiom.org/chatbot           |
 | regdemo      | Small company checker | https://axiom.org/reg-demo          |
-| builder      | Form Builder          | https://axiom.org/builder           |
 | workflow     | Workflow checker      | https://axiom.org/workflow          |
-| snap         | CO SNAP cliffs        | https://axiom.org/snap              |
+| snap         | NY SNAP cliffs        | https://axiom.org/snap              |
 | microsim     | Microsim              | https://axiom.org/microsim          |
 | guidance     | Guidance impact       | https://axiom.org/guidance          |
 | architecture | Architecture          | https://axiom.org/architecture      |
