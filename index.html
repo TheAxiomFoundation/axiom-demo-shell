@@ -153,16 +153,11 @@
         <!-- No-JS fallback: the same rows as USECASES below, with posters and
              plain links. tests/gallery.e2e.test.cjs checks it matches. -->
         <noscript><div class="rows">
-        <section class="row" style="--n:2">
+        <section class="row" style="--n:1">
           <div class="row-label"><h2 class="row-title">Build government systems on the law</h2><p class="row-note">Eligibility, casework, and intake running directly on encoded statute and regulation.</p></div>
           <a class="tile" href="https://axiom.org/workflow" target="_blank" rel="noreferrer" data-demo="workflow" aria-label="Check a workflow">
             <span class="pvthumb tile-thumb preview-workflow is-poster" aria-hidden="true"><span class="tile-ph">Workflow checker</span><span class="tile-poster" style="background-image:url(posters/workflow.png)"></span></span>
             <span class="tile-cap"><span class="tile-kicker">Workflow checker</span><span class="tile-title">Check a workflow</span></span>
-            <span class="tile-go" aria-hidden="true">↗</span>
-          </a>
-          <a class="tile" href="https://axiom.org/guidance" target="_blank" rel="noreferrer" data-demo="guidance" aria-label="Reconcile primary sources">
-            <span class="pvthumb tile-thumb preview-guidance is-poster" aria-hidden="true"><span class="tile-ph">Guidance impact</span><span class="tile-poster" style="background-image:url(posters/guidance.png)"></span></span>
-            <span class="tile-cap"><span class="tile-kicker">Guidance impact</span><span class="tile-title">Reconcile primary sources</span></span>
             <span class="tile-go" aria-hidden="true">↗</span>
           </a>
         </section>
@@ -223,7 +218,7 @@
         var USECASES = [
           { key: "gov", title: "Build government systems on the law",
             note: "Eligibility, casework, and intake running directly on encoded statute and regulation.",
-            ids: ["workflow", "guidance"] },
+            ids: ["workflow"] },
           { key: "ai", title: "Ground AI models in citable law",
             note: "Assistants and agents that can call encoded rules for their numbers and link the legal source where one is recorded.",
             ids: ["chatbot"] },

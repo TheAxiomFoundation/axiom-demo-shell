@@ -11,7 +11,7 @@ One surface: the gallery (`index.html`). The Journey page was removed in
 The gallery shows every Axiom demo on one screen as a scaled live preview,
 grouped into three rows by use case (`USECASES` in `index.html`):
 
-- **Build government systems on the law** — Workflow checker, Guidance impact
+- **Build government systems on the law** — Workflow checker
 - **Ground AI models in citable law** — Chatbot
 - **Simulate policy on real rules** — Benefits cliff explorer (New York SNAP), Microsim
 
@@ -65,7 +65,6 @@ mirrors it. The old `*.vercel.app` URLs remain live and redirect to the
 | workflow     | Workflow checker      | https://axiom.org/workflow          |
 | snap         | NY SNAP cliffs        | https://axiom.org/snap              |
 | microsim     | Microsim              | https://axiom.org/microsim          |
-| guidance     | Guidance impact       | https://axiom.org/guidance          |
 | architecture | Architecture          | https://axiom.org/architecture      |
 | law          | Axiom App             | https://app.axiom-foundation.org/   |
 | graph        | Graph viewer          | https://axiom.org/graph-viewer      |
