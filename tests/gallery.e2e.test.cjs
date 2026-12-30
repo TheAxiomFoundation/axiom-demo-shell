@@ -8,7 +8,7 @@ const { chromium, devices } = require("playwright");
 const { loadProto, serve } = require("./helpers.cjs");
 
 const PROTO = loadProto();
-const GALLERY_IDS = ["workflow", "guidance", "chatbot", "snap", "microsim"];
+const GALLERY_IDS = ["workflow", "chatbot", "snap", "microsim"];
 
 let browser, srv;
 test.before(async () => { browser = await chromium.launch(); srv = await serve(); });

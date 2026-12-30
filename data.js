@@ -10,7 +10,6 @@
     workflow: "https://axiom.org/workflow",
     snap: "https://axiom.org/snap",
     microsim: "https://axiom.org/microsim",
-    guidance: "https://axiom.org/guidance",
     architecture: "https://axiom.org/architecture",
     law: "https://app.axiom-foundation.org/",
     graph: "https://axiom.org/graph-viewer",
@@ -66,9 +65,6 @@
     { id: "chatbot", kicker: "Chatbot", title: "Ask about benefits and taxes",
       desc: "An OpenAI model with tool access to the Axiom rules engine, for US benefit and tax estimates.",
       mode: "App", geo: "US", badge: "rules engine", featured: true, audience: "ai" },
-    { id: "guidance", kicker: "Guidance impact", title: "Reconcile primary sources",
-      desc: "An agentic legal diff — coverage outcomes as guidance changes.",
-      mode: "App", geo: "US", badge: "agentic", audience: "gov" },
     // — Government —
     { id: "workflow", kicker: "Workflow checker", title: "Check a workflow",
       desc: "Colorado SNAP processing rules (10 CCR 2506-1) mapped to RuleSpec.",
@@ -100,7 +96,6 @@
   // the no-JS fallback in index.html show these instead of live iframes.
   var POSTERS = {
     workflow: "posters/workflow.png",
-    guidance: "posters/guidance.png",
     chatbot: "posters/chatbot.png",
     snap: "posters/snap.png",
     microsim: "posters/microsim.png"
@@ -109,7 +104,7 @@
   // "live" keeps the scaled live iframe in each card. Anything else gets a
   // poster, and the live demo loads only when the visitor opens the card.
   // Phones and tablets (no hover, coarse pointer) keep offscreen frames alive
-  // as the visitor scrolls, so five live demos pile up in one tab there.
+  // as the visitor scrolls, so four live demos pile up in one tab there.
   function previewMode(env) {
     return env.hover && env.finePointer && !env.reducedMotion ? "live" : "poster";
   }

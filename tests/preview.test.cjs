@@ -15,7 +15,7 @@ const fc = require("fast-check");
 const { ROOT, loadProto } = require("./helpers.cjs");
 
 const PROTO = loadProto();
-const GALLERY_IDS = ["workflow", "guidance", "chatbot", "snap", "microsim"];
+const GALLERY_IDS = ["workflow", "chatbot", "snap", "microsim"];
 const env = fc.record({ hover: fc.boolean(), finePointer: fc.boolean(), reducedMotion: fc.boolean() });
 const anyId = fc.constantFrom(...Object.keys(PROTO.DEST));
 const iframes = (html) => (html.match(/<iframe\b/g) || []).length;
